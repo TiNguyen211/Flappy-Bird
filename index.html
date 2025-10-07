@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="startGame()">
+
+<canvas id="myCanvas" width="750" height="750"  style="border: 1px solid red"></canvas>
+
+<div id="menu">
+    <button onclick="playGame()">Play</button>
+    <button id="restartBtn" onclick="restartGame()" style="display:none;">Restart</button>
+</div>
+
+<p>Press <b>Space</b> to fly</p>
+<p>How long can you stay alive?</p>
+
+<script src="myGame.js"></script>
+<script src="Control.js"></script>
+
+
+</body>
+</html>
